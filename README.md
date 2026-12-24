@@ -4,12 +4,16 @@ Shows phone company records (call detail records), license plate scans, GPS and 
 
 **Owner: Pedro Noel Palacios · Built by Claude (Anthropic)**
 
+[![Download CDR Mapper for Windows](download.svg)](https://github.com/pnpalacios/cdr-mapper/releases/latest/download/CDR.Mapper.Setup.exe)
+
+*The button downloads Setup. Setup then downloads the map (3.3 GB) by itself. An activation key is needed.*
+
 ![Three phones on the map](phones.png)
 *All pictures use made-up data.*
 
 ## Download and install (Windows 10 or 11, 64-bit)
 
-1. Download **CDR.Mapper.Setup.exe** from the [latest release](https://github.com/pnpalacios/cdr-mapper/releases/latest).
+1. Press the **Download** button above, or download [CDR.Mapper.Setup.exe](https://github.com/pnpalacios/cdr-mapper/releases/latest/download/CDR.Mapper.Setup.exe). Do not use the green *Code* button: that is only this page, not the program.
 2. Open it, choose the folder and press **Install**. The map (3.3 GB) is downloaded once. If the download stops, open Setup again: it goes on where it was.
 3. Start **CDR Mapper** from the Desktop or the Start menu. It opens in your web browser.
 
