@@ -19,7 +19,7 @@ Windows may show a blue warning, because the program is not signed by a company 
 
 ## Activation key
 
-The program works only with an activation key. At the first start it shows a code (`CDR-...`). Send that code to the owner of the program and type the key that you get back. A key is for one computer and lasts 1 year at most.
+The program works only with an activation key. At the first start it shows a code (`CDR-...`). Email that code to the owner of the program (the address is on that screen) and type the key that you get back. A key is for one computer and lasts 1 year at most.
 
 ## What it does
 
